@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-notes-automation"
+version = "1.0.0"
+description = "Zero-dependency toolkit that turns raw meeting transcripts into structured notes, action items and CSV trackers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "meeting-notes-automation contributors" }]
+keywords = ["meeting-notes", "transcript", "action-items", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
